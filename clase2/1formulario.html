@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Formulario</h1>
+    <form
+        action="./procesaData.php"
+        method="GET || POST"
+    >
+        <label for="nombre">Escribe tu nombre</label>
+        <input type="text" id="nombre" placeholder="Nombre">
+        
+        <label>digita el numero
+            <input type="number" placeholder="Numero">
+        </label>
+
+        <input type="password" placeholder="Clave">
+
+        <input type="email" placeholder="Clave">
+        <input type="url" placeholder="URL">
+        <input type="url" placeholder="URL">
+        <input type="search" placeholder="busqueda">
+        <input type="color">
+        <input type="file">
+        <!-- *OTROS ATRIBUTOS: max, min, step -->
+          <input 
+            type="number" 
+            placeholder="Cantidad"
+            max="20"
+            min="5"
+            step="5"
+          >
+
+          <input type="date">
+          <input type="datetime-local">
+          <input type="month">
+
+          <input 
+            type="date"
+            min="2025-02-25"
+            max="2025-12-25"
+            step="2"
+          >
+
+          <div>
+            <label> Mujer
+              <input type="radio" name="genero" value="mujer" > 
+        </label>
+        <label> Hombre
+            <input type="radio" name="genero" value="hombre" > 
+        </label>
+        <label> indeterminado
+            <input type="radio" name="genero" value="indeterminado" > 
+        </label>
+        <!--! 👀⚠️ genero==mujer -->
+    </div>
+    
+    <div>
+              <input type="checkbox" name="sabores" value="chocolate" > 
+              <input type="checkbox" name="sabores" value="fresa" > 
+              <input type="checkbox" name="sabores" value="coco" > 
+<!-- sabores = ['chocolate', 'fresa'] -->
+          </div>
+
+
+    
+
+
+
+
+
+       
+        <select id="pais" name="pais">
+            <option>cual es </option>
+            <option value="venezuela">VE</option>
+            <option value="col">CO</option>
+            <option value="mex">MX</option>
+            <!-- pais = 'mex' -->
+             <!-- pais = document/gentElemntById('pais').value -->
+        </select>
+
+<br>
+        <textarea 
+            placeholder="Dime tu comentario"
+            rows="10" cols="80"
+            maxlength="300"
+            ></textarea>
+    
+    
+
+                <!--TODO: BOTONERA -->
+        <input type="submit" value="enviar TDD Inp">
+        <input type="reset" value="Reset">
+        <button type="submit">Enviar con btn</button>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        section{
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            margin: 10px;
+        }
+        .static{
+            background-color: blue;
+            position: static;
+            top: 20px;
+            left:20px;
+        }
+        .relative{
+            background-color: rgb(21, 218, 14);
+            position: relative;
+            top: 20px;
+            left:20px;
+        }
+        .absolute{
+            background-color: rgb(218, 14, 55);
+            position: absolute;
+            top: 20px;
+            left:20px;
+        }
+        .fixed{
+            background-color: rgb(14, 218, 201);
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            width: 100vw;
+            padding: 0;
+            margin: 0;
+        }
+        .sticky{
+            background-color: rgb(202, 247, 0);
+            position: sticky;
+            top: 70px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Poisicionamiento</h1>
+    <section class="static">soy static, soy default</section>
+    <section class="relative">soy relative
+
+
+        <section class="absolute">soy absolute</section>
+
+    </section>
+
+
+    <section class="fixed">soy fixed</section>
+    <section class="sticky">soy sticky</section>
+
+    <article style="height: 100vh;"></article>
+
+    
+</body>
+</html>

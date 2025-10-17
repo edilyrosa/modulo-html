@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            width: 80%;
+            border-collapse: collapse;
+            border-color: rgb(59, 126, 104);
+            margin: 20px auto;
+        }
+        
+        tr:nth-child(even){
+            background-color: rgb(181, 224, 224);
+        }
+
+
+        th{
+            background-color: rgb(217, 234, 234);
+        }
+    </style>
+</head>
+<body>
+    <h1>tablas</h1>
+    <table border="1">
+        <caption>Tabla de usurios</caption>
+        <tr><th>Nombre</th> <th>Edad</th></tr>
+        <tr><td>David</td> <td>20</td></tr>
+        <tr><td>Ana</td> <td>40</td></tr>
+    </table>
+
+    <table border="1" class="tabla-semantica">
+        <caption>Tabla de usurios Semantica</caption>
+        <thead>
+             <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>David</td> 
+                <td rowspan="2">20</td>
+            </tr>
+            <tr>
+                <td>David 1</td> 
+          
+            </tr>
+            <tr>
+                <td>Mari</td> 
+                <td>21</td> 
+            </tr>
+            <tr>
+                <td>Jose</td> 
+                <td>26</td> 
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2">Voy a ocu 2 col</td>
+            </tr>
+        </tfoot>
+
+    </table>
+</body>
+</html>

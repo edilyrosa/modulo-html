@@ -1,0 +1,191 @@
+Clase 2: Formularios y tablas → Clase 10: Proyecto: landing + formulario + clima 
+
+📝 FORMULARIOS HTML
+Los formularios son la forma principal de capturar información del usuario en la web. 
+Permiten enviar datos al servidor para procesarlos.
+Se utilizan para logins, registros, búsquedas, encuestas, etc. Entonces, son fundamentales para la interacción en la web. 
+
+
+💡Estructura básica:
+<form action="/ruta-destino" method="POST">
+  <!-- Campos del formulario -->
+</form>
+
+💡Atributos Principales del <form>
+Atributo        Valores         Descripción
+
+action          URL             Destino donde se envían los datos y puede ser cualquier
+                                servidor: Node.js, PHP, Python, Java, etc. 
+                                ¡Lo importante es que el servidor esté escuchando en esa ruta! 🚀
+
+method          GET, POST       Método HTTP de envío
+                                GET: Envía los datos como parte de la URL. Es visible para el usuario y tiene un límite de longitud. Se usa para solicitudes no sensibles, como búsquedas.
+                                POST: Envía los datos en el cuerpo de la solicitud HTTP. No es visible en la URL y no tiene límite de longitud. Es ideal para datos sensibles como contraseñas o información personal.
+
+autocomplete    on, off         Activa/desactiva autocompletado
+                                ⚠️Usa los valores estándar del navegador 
+                                (name, tel, email, bday, etc.)
+
+novalidate      booleano        Desactiva validación HTML5
+
+text
+https://www.ejemplo.com/pagina?clave1=valor1&clave2=valor2
+Aquí, "clave1" y "clave2" son los nombres de los parámetros y "valor1" y "valor2" sus valores respectivos. Esta estructura permite enviar datos como filtros o criterios de búsqueda a través de la URL. El servidor interpreta estos parámetros para devolver contenido personalizado o filtrado según esos valores
+
+⚠️ Consideraciones importantes:
+CORS: Si el frontend está en un dominio diferente al backend, necesitas configurar CORS en Node.js
+Recarga de página: Usar action + method="POST" recarga la página. Para evitarlo, usa JavaScript → e.preventDefault(); 
+
+
+💡Elementos de Entrada Principales
+1️⃣ <input> - El más versátil
+<!-- Texto básico -->
+<input type="text" name="nombre" placeholder="Tu nombre" required>
+
+<!-- Email con validación -->
+<input type="email" name="correo" required>
+
+<!-- Contraseña -->
+<input type="password" name="pass" minlength="8">
+
+<!-- Número -->
+<input type="number" name="edad" min="18" max="99" step="1">
+
+<!-- Fecha -->
+<input type="date" name="nacimiento">
+
+<!-- Checkbox -->
+<input type="checkbox" name="acepto" value="si" checked>
+
+<!-- Radio buttons -->
+<input type="radio" name="genero" value="masculino"> Masculino
+<input type="radio" name="genero" value="femenino"> Femenino
+
+<!-- Archivo -->
+<input type="file" name="documento" accept=".pdf,.jpg">
+
+<!-- Color -->
+<input type="color" name="favorito">
+
+<!-- Rango -->
+<input type="range" name="volumen" min="0" max="100" value="50">
+
+
+💡Atributos importantes de <input>:
+name: Nombre del campo que dentificar el dato (valor) cuando se envía al servidor.
+value: Valor predeterminado
+placeholder: Texto de ayuda
+required: Campo obligatorio
+disabled: Deshabilitado
+readonly: Solo lectura
+maxlength: Longitud máxima
+pattern: Expresión regular para validación
+🤔👀Ejemplo: Validación con Pattern
+<input type="tel" name="telefono" pattern="[0-9]{10}" 
+       placeholder="10 dígitos" 
+       title="Ingresa 10 dígitos numéricos">
+
+2️⃣ <textarea> - Texto multilínea
+html<textarea name="comentarios" rows="5" cols="40" maxlength="500"></textarea>
+
+3️⃣ <select> - Menú desplegable
+html<select name="pais" required>
+  <option value="">Selecciona un país</option>
+  <option value="mx">México</option>
+  <option value="ar">Argentina</option>
+  <option value="es" selected>España</option>
+</select>
+
+4️⃣ <button> - Botones
+html<button type="submit">Enviar</button>
+<button type="reset">Limpiar</button>
+<button type="button">Acción JS</button>
+
+🧑🏽‍💻Código de Muestra Completo
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Registro</title>
+</head>
+<body>
+    <h1>Formulario de Registro</h1>
+    
+    <form action="/procesar" method="POST">
+        
+        <!-- Datos Personales -->
+        <fieldset>
+            <legend>Datos Personales</legend>
+            
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <br><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad" min="18" max="100">
+            <br><br>
+            
+            <label>Género:</label>
+            <input type="radio" id="masc" name="genero" value="M">
+            <label for="masc">Masculino</label>
+            
+            <input type="radio" id="fem" name="genero" value="F">
+            <label for="fem">Femenino</label>
+            
+            <input type="radio" id="otro" name="genero" value="O">
+            <label for="otro">Otro</label>
+        </fieldset>
+        <br>
+        
+        <!-- Preferencias -->
+        <fieldset>
+            <legend>Preferencias</legend>
+            
+            <label for="pais">País:</label>
+            <select id="pais" name="pais" required>
+                <option value="">Selecciona...</option>
+                <option value="mx">México</option>
+                <option value="es">España</option>
+                <option value="ar">Argentina</option>
+            </select>
+            <br><br>
+            
+            <label>Intereses:</label><br>
+            <input type="checkbox" id="tech" name="intereses" value="tecnologia">
+            <label for="tech">Tecnología</label><br>
+            
+            <input type="checkbox" id="dep" name="intereses" value="deportes">
+            <label for="dep">Deportes</label><br>
+            
+            <input type="checkbox" id="art" name="intereses" value="arte">
+            <label for="art">Arte</label>
+            <br><br>
+            
+            <label for="bio">Biografía:</label><br>
+            <textarea id="bio" name="biografia" rows="4" cols="50"></textarea>
+        </fieldset>
+        <br>
+        
+        <!-- Términos -->
+        <input type="checkbox" id="terminos" name="terminos" required>
+        <label for="terminos">Acepto los términos y condiciones</label>
+        <br><br>
+        
+        <!-- Botones -->
+        <button type="submit">Registrarse</button>
+        <button type="reset">Limpiar</button>
+        
+    </form>
+</body>
+</html>
+
+👀⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️PRÁCTICA: Formulario de Contacto Básico que incluya:
+Nombre (obligatorio, con )
+Email (obligatorio, con pattern para permitir solo letras.)
+Teléfono (tipo tel)
+Mensaje (textarea de 5 filas)
+Botón de envío
