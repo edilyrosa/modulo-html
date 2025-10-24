@@ -1,3 +1,163 @@
+**********************************Las etiquetas HTML:
+Identifican o MARCAN el contenido a mostrar o configurar en el navegador. 
+El marcado de las etiquetas NO es visibles, solo su contenido.
+
+1. <!DOCTYPE html> se coloca AL INICIO del archivo .html
+Indica al navegador que el documento está escrito con la 
+versión moderna y estándar  HTML5. 
+
+2. <html> El gran contenedor. Ocupa el atributo lang="es"> 
+Anida las dos secciones principales siguientes: <head> y <body>
+
+2.1. <head> Contiene las etiquetas de metadatos y configuración inicial, 
+que NO son visibles en la ventana del navegador.
+
+2.2. <body> Contiene las etiquetas del contenido visible de la página web,
+ que el usuario ve y con el que interactúa como: textos, imágenes, menu, btn...
+
+
+*******Sintaxis:
+1. Entre signos de menor y mayor <nombre_de_la_etiqueta>
+2. Las etiquetas deben cerrarse, etiqueta que se abre, etiqueta que se cierra. 
+Se cierra con "/" al inicio de la etiqueta de cierre, </body>
+Salvo las etiquetas autocontenidas, porque son elementos vacíos,
+aunque puedes usarlo:  <br> || <br/>
+3. Dentro de la etiqueta de apertura se establecen los atributos necesarios.
+4. Existen etiquetas HTML contenedoras o padres, en cuyo caso, los hijos contenidos 
+deben estar indentados dentro, Las etiquetas deben anidarse correctamente: 
+
+<!--* SINTAXIS: Entre <> <nombre_de_la_etiqueta>, con "/" al incicio de la tag de cierre. -->
+<!--* SINTAXIS: etiqueta que se abre, etiqueta que se cierra, Salvo las autocontenidas. -->
+<!--* SINTAXIS: En la etiqueta de apertura se establecen los atributos necesarios. -->
+<!--* ATRIBUTOS: característica de configuracion para modificar el comportamiento o apariencia de la tag. -->
+
+
+
+
+
+***********Estructura HTML: <head> Metadatos y Encabezados
+Funcionalidad, configuracion y SEO
+**<meta>: 
+<meta name="description"content="Este es un sitio web que…">
+
+**<link>:
+<link>: relaciona tu página web y un recurso externo, enlazándolos. 
+Requiere de al menos dos atributos clave:
+1. href: URL del recurso externo. 
+2. rel: Define la relación entre ambos, valores: stylesheet, icon, canonical
+https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
+https://fonts.google.com/selection -> require style -> font-family
+https://fonts.googleapis.com/css2?family=Pacifico&display=swap
+
+**<script> y <noscript>, <style>, <title>, 
+
+
+
+
+
+
+
+********************Estructura HTML: <body> Etiquetas de Contenido y Agrupación 
+1. Construcción de contenido dentro del BODY, con h1 a h6, p, div, span, br, hr. 
+
+2. Etiquetas en línea y etiquetas de bloque.
+propiedad: display
+valores: block; inline; inline-block, flex, grid, none…
+
+Elemento         | Tipo           | Característica principal
+---------------- | ----------     | -------------------------------------------
+Bloque (block)   | Ocupa toda     | Comienza en línea nueva; puede contener otros
+                 | el ancho       | bloques e inline; acepta width, height, 
+                 | disponible     | márgenes verticales.
+                 | del contenedor |
+
+Ejemplos típicos: <div>, <p>, <h1>-<h6>, <ul>, <section>
+
+En línea (inline)| Ocupa sólo     | Se muestra en la misma línea; no acepta width,
+                 | el espacio     | height ni márgenes verticales (superiores o
+                 | necesario      | inferiores); no inicia línea nueva.
+                 
+Ejemplos típicos: <span>, <a>, <strong>, <em>, <img>
+
+💡inline-block: Se comporta como un elemento en línea, No genera nueva línea entre elementos vecinos.
+Sí puedes: definir: width, height,  márgenes y padding en todos los ejes, como un bloque.
+
+
+
+***********************Etiquetas semánticas!!!
+Describe el significado del contenido que contiene. 
+Da estructura visual y significado lógico.
+Mejora la accesibilidad, el SEO y la mantenibilidad.
+Los motores de búsqueda como Google leen la estructura semántica del HTML 
+para entender el contenido y posicionarlo correctamente. 
+Por ejemplo: Google le da más peso al contenido dentro de:
+
+1. <header> y <footer> 
+Encabezado de una página o sección, con: títulos, logotipos, menús de navegación.
+Pie de página de una sección o de la página completa, info contacto, derechos, enlaces legales, etc.
+
+2. <nav>: Contiene enlaces de navegación principales o secundarios.
+
+3. <h1> a <h6> Jerárquica de los títulos y subtítulos.
+
+4. <main>: Contiene el contenido principal de la página, único y central para cada documento.
+
+5. <article>, <section>, y <aside>
+**<article>: bloque de contenido autónomo e independiente.
+Normalmente contiene metadatos como título, autor o fecha.
+Ejemplo: un post de blog.
+**<section>:sección temática genérica dentro del documento.
+Es una agrupación lógica de contenido relacionado dentro de la página.
+** <aside> Contiene contenido relacionado tangencialmente o complementario
+ al contenido principal. Usualmente se presenta barras laterales, 
+ notas al margen, biografías de autores, o publicidad.
+No forma parte del flujo principal del documento, sino que aporta información adicional.
+
+Diferencias clave resumidas
+Elemento  | Función principal                        | Independencia    | Ejemplo típico
+----------| -----------------------------------------| ---------------  | ------------------------------
+<article> | Contenido autónomo, lógico por sí mismo  | Sí               | Post de blog, comentario, noticia
+<section> | Agrupación temática dentro del documento | No necesariamente| Capítulos, secciones de página
+<aside>   | Contenido complementario o tangencial    | No               | Barra lateral, publicidad, notas
+
+6. <figure>, <table>, <form>... <em>, <strong>, <mark>, <code>
+<hr> Representar una separación temática 
+
+******etiquetas NO semanticas: <div>, <span>, 
+
+
+********************************LISTAS.
+La viñeta pertenece al contenedor de lista (ul) y no al propio li. 
+liminar viñetas es ajustar el estilo de la lista (ul) con list-style: none o list-style-type: none.
+
+⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️EJERCICIO⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️
+Instrucciones paso a paso:
+Crea un HTML básico con una lista no ordenada de 5 pasatiempos. Usa etiquetas semánticas cuando puedas.
+Aplica CSS para que todos los elementos de la lista aparezcan en una sola fila, sin romper la línea.
+Propuesta inicial (hazlo con display: inline para entender la diferencia, luego mejora con inline-block 
+si necesitas control de tamaño, y agregar margenes)
+
+********************************ANCOR
+⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️DESAFIO⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️⛹🏽‍♀️
+🎯Actividad: sitio web con navegación entre vistas y enlaces ancla
+🎯Objetivo: Practicar enlaces (<a>), navegación interna entre secciones ancladas, navegación entre páginas, 
+y navegacion externa al sitio oficial (Amazon).
+Escena general: Crear un sitio mínimo con dos vistas/páginas: index.html y contacto.html. En ambas páginas 
+habrá una navegación que permita ir entre ellas y un enlace al sitio oficial (Amazon). Además, la página 
+index debe tener una navegación interna que lleve a 2 secciones ancladas dentro de la misma página mediante 
+un enlace con href="#inicio" (u otro id).
+Estructura sugerida de archivos:
+index.html (con secciones internas)
+contacto.html
+📚Crea elementos header en mabas paginas, con los respectivos enlaces
+
+
+
+
+
+
+
+
 Clase 2: Formularios y tablas → Clase 10: Proyecto: landing + formulario + clima 
 
 📝 FORMULARIOS HTML
@@ -189,3 +349,8 @@ Email (obligatorio, con pattern para permitir solo letras.)
 Teléfono (tipo tel)
 Mensaje (textarea de 5 filas)
 Botón de envío
+
+
+
+
+

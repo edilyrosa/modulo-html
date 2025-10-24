@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .contenedor-grid {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: 80px 1fr 60px;
+            grid-template-areas:
+                "header header"
+                "sidebar main"
+                "footer footer";
+            gap: 20px;
+            height: 100vh;
+            padding: 20px;
+        }
+        .header { grid-area: header; background-color: #3498db; }
+        .sidebar { grid-area: sidebar; background-color: #2ecc71; }
+        .main { grid-area: main; background-color: #e74c3c; }
+        .footer { grid-area: footer; background-color: #9b59b6; }
+        .item {
+            padding: 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor-grid">
+    <div class="item header">Header</div>
+    <div class="item sidebar">Sidebar</div>
+    <div class="item main">Main</div>
+    <div class="item footer">Footer</div>
+</div>
+</body>
+</html>

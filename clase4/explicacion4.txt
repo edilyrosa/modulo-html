@@ -1,0 +1,164 @@
+Clase 3: Selectores CSS, fuentes, márgenes, paddings
+*********************************FUENTES:
+1. son propiedades heredables, pero con 0 especificidad.
+Las propiedades de fuente (por ejemplo, font-family, color) se heredan 
+por defecto de los ancestros a los descendientes, a menos que una regla más específica la sobrescriba.
+La herencia no suma especificidad; el valor heredado puede ser sobrescrito por cualquier selector 
+más específico o por un estilo inline.
+2. PROPIEDADES CSS DE FUENTES
+font-family
+•	Define la familia tipográfica. Se recomienda incluir fuentes alternativas (fallback)
+    font-family: 'Courier New', Courier, monospace;
+
+font-size
+•	Tamaño de la fuente
+    font-size: 16px Absoluto| 2rem Relativo a <html| 2em, 200% Relativo a <padre ;
+
+
+font-weight
+•	Grosor de la fuente. Valores: normal, bold, bolder, lighter, 100-900
+    font-weight: bold;
+
+
+font-style
+•	Estilo de la fuente. Valores: italic, normal, oblique
+    font-style: italic;
+ 
+ line-height
+•	Altura de línea (espaciado vertical entre líneas). 
+    Tipos de valores permitidos para line-height
+    Valor escalar (sin unidades): ejemplo 1.5, como factor multiplicador
+    Unidades de longitud: px, em, %, etc.
+    Palabras clave: normal, inherit, initial, etc.
+    p {
+        font-size: 16px;
+        line-height: 1.5; /* Resultado: 24px */
+    }
+
+
+text-align
+•	Alineación del texto. Valores: left, right, center, justify
+    text-align: justify;
+
+
+text-decoration
+     text-decoration:underline;
+    text-decoration:underline wavy red;
+
+text-transform
+ text-transform: capitalize | lowercase | lowercase;
+
+
+letter-spacing y word-spacing
+    letter-spacing: 2px;
+    word-spacing: 4px;
+
+
+
+
+CLASE 4: FLEXBOX, GRID Y RESPONSIVE DESIGN.
+
+****************************** FLEXBOX
+
+  .contenedor{ /*<!--* PROPS CSS de un contenedor flex*/
+           /* display: flex ; <!--* ya lo tiene, en contenetor-flex  */
+            flex-direction: row-reverse;
+            flex-direction: column-reverse;
+            flex-direction: column;
+            flex-direction: row; /*<!--* Default*/
+            
+            flex-wrap: nowrap; /*<!--* Default*/
+            flex-wrap: wrap-reverse;  /*<!--* crear muchos items para verlo*/
+            flex-wrap: wrap;
+            
+             
+            /* Alinea items a lo largo del eje principal: horizontal por defecto */
+            justify-content: flex-start; /*<!--* Default verlo → flex-direction: row; */
+            justify-content: center; 
+            justify-content: flex-end;
+            justify-content: space-between; /* Espacio entre items */
+            justify-content: space-around;  /* Espacio alrededor de items */
+            justify-content: space-evenly;  /* Espacio uniforme */ 
+                    
+            /*Alinea items a lo largo del eje transversal, vertical por defecto */
+            align-items: stretch; /*<!--* Default, verlo → flex-direction: column; */
+            align-items: center;
+            align-items: flex-end; 
+            align-items: flex-start;
+
+            gap: 20px;              /* Espacio uniforme */
+            gap: 10px 20px;         /* row-gap column-gap */
+            row-gap: 10px;          /* Solo entre filas */
+            column-gap: 30px;       /* Solo entre columnas */
+
+        }
+        .item {
+            /* Define el tamaño inicial del item antes de distribuir espacio. */
+            flex-basis: 300px; /* punto de partida para el ancho (o alto si la dirección es columna)  */
+            
+            /* cuánto puede crecer (en  espacio sobrante) el item respecto a los demás. */
+            flex-grow: 1;      /* Crece para llenar espacio */
+            flex-grow: 2;      /* Crece el doble que otros con flex-grow: 1 */
+            flex-grow: 0;      /* <!--* Default, no crece */
+                
+            /* Define cuánto puede encogerse (falta de espacio) el item, quien tiene shrink mayor, se reduce más rápido */
+            flex-shrink: 0;    /* No se encoge */
+            flex-shrink: 1;    /* <!--* Default, puede encogerse */
+            flex: 0 1 300px;      /* No crece, se encoge, 300px */
+            }
+
+
+🤸🏽‍♀️🤸🏽🤸🏽‍♂️💪🏽Práctica de Flex: Card Vertical con Alturas Proporcionadas
+Instrucciones:
+1. Crea una página HTML.
+2. Dentro del <body>, crea un div que sera la card contenedora flexible de 300px (ancho) x 400px (alto), centrala dentro de body.
+3. Dentro de la card añade tres elementos en orden:
+3.1. Un título, 20% de la altura total, NO crece Ni se encoge
+3.2. Una imagen,  ocupa 40% de la altura total,  NO crece Ni se encoge
+3.3. Una descripción, ocupa 40% de la altura total,  NO crece Ni se encoge
+→ Usa Flexbox en la card para apilar los elementos verticalmente centrados uno debajo del otro y asignarles las proporciones de alto indicadas.
+→ Centra la card dentro del contenedor principal.
+→ Aplica borde a la card y a la imagen.
+
+
+
+****************************** GRID
+
+   .div-container{
+            background-color: #eee;
+            display: grid;
+            /* <!--* Grid de 2(rows) x 3(columns), tiene 6 items hijos */
+            grid-template-columns: repeat(3, 1fr);   /* <!--* cuantas columnas */
+            grid-template-rows: 100px 150px;   /* <!--* cuantos registros */
+            
+            gap: 10px;          /* Espacio uniforme */  
+                 
+            gap: 10px 40px;     /* row-gap column-gap */
+            row-gap: 10px;
+            column-gap: 40px; 
+             
+
+            /* Alinea items horizontalmente dentro de sus celdas.: start | center | end | stretch (default); */
+            justify-items: center;    /* Centro */
+            justify-items: end;       /* Derecha */
+            justify-items: start;     /* Izquierda */
+            justify-items: stretch;   /* Por defecto: llenar celda */
+
+
+            /* Alinea items verticalmente dentro de sus celdas.: start | center | end | stretch (default); */
+            align-items: start;
+            align-items: end;
+            align-items: center;
+            align-items: stretch;     /* Por defecto */
+
+        }
+         /* <!--* Otro Grid ejemplo de 2(rows) x 3(columns), tiene 6 items hijos */
+        .div-container{ 
+            grid-template-columns: 400px 100px 1fr;
+            grid-template-rows: 100px 300px;
+        }
+
+
+
+****************************** RESPONSIVE DESIGN
+

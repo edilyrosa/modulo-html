@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div-container{
+            display: grid;
+            /* Grid 2(row) x 3 (col), 6 hijos */
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 100px 150px;
+            gap: 10px;
+            
+            grid-template-columns: 400px 100px 1fr;
+            grid-template-rows: 100px 300px;
+
+        }
+
+
+
+
+        .div-container > div{
+            background: rgb(155, 217, 234);
+            border: 2px solid black;
+            /* centemos el contenido de los hijos */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>GRID</h1>
+
+    <div class="div-container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>
+</body>
+</html>

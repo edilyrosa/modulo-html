@@ -1,0 +1,86 @@
+Clase 3: Selectores CSS, fuentes, márgenes, paddings 
+
+
+3. MODELO DE CAJA: MÁRGENES Y PADDINGS
+
+### 3.1 El Modelo de Caja (Box Model)
+Cada elemento HTML es una caja rectangular compuesta por:
+```
+┌─────────────────────────────────┐
+│         MARGIN (exterior)       │
+│  ┌───────────────────────────┐  │
+│  │    BORDER (borde)         │  │
+│  │  ┌─────────────────────┐  │  │
+│  │  │  PADDING (relleno)  │  │  │
+│  │  │  ┌───────────────┐  │  │  │
+│  │  │  │   CONTENT     │  │  │  │
+│  │  │  │  (contenido)  │  │  │  │
+│  │  │  └───────────────┘  │  │  │
+│  │  └─────────────────────┘  │  │
+│  └───────────────────────────┘  │
+└─────────────────────────────────┘
+```
+
+**Tamaño total del elemento:**
+```
+
+FORMAS DE APLICAR MARGIN Y PADDING
+/* <!-- !MARGIN Y PADDING  */
+padding: 20px;
+/* <!--*  hacia todos los lados */
+ margin: 20px;
+/* <!--* eje y eje x */
+margin: 0px 20px;
+/* <!--* centrado horizontal */
+ margin: 20px auto;
+/* <!--* top - right/left - bottom */
+margin: 10px 20px 30px;
+/* <!--* sentido horario: top, right, bottom, left */
+margin: 10px 20px 30px 40px;
+
+/* <!-- !BORDES  */
+border-style: none;       /* Sin borde (por defecto) */
+border-style: hidden;     /* Oculto (igual que none) */
+border-style: solid;      /* Línea sólida */
+border-style: dashed;      /* Línea discontinua con guiones */
+border-style: dotted;      /* Línea discontinua con puntos */
+border-style: double;      /* Línea doble */   
+border-style: groove;     /* Efecto 3D hundido */ 
+border-style: ridge;      /* Efecto 3D elevado */
+border-style: inset;      /* Efecto hundodo o incrustado */
+border-style: outset;     /* Efecto elevado*/
+border-radius: 8px;
+
+
+Ancho total = width + padding-left + padding-right + border-left + border-right 
+Alto total = height + padding-top + padding-bottom + border-top + border-bottom 
+
+
+
+CONSECUENCIAS EL USO FIJAR UN ÁREA FIJA AL ELEMENTO CON WIDTH Y HEIGHT
+width y height: Definen el tamaño del área de contenido, sino lo fijas, esta tomara solo el espacio necesario 
+para su contenido o el ancho de padre, si es en linea o bloque, respectivamente. PERO, Si lo fijas, el 
+Contenido podría desbordar la cajita, lo que podemos controlar con la propiedad overflow: visible | hidden | scroll | auto
+
+
+TAMAÑO RESPONSIVO: MAX-WIDTH, MIN-WIDTH, MAX-HEIGHT, MIN-HEIGHT
+max-width: Ancho MÁXIMO que puede tener el elemento
+min-width: Ancho MÍNIMO que debe tener el elemento
+max-height: Alto MÁXIMO que puede tener el elemento
+min-height: Alto MÍNIMO que debe tener el elemento
+
+
+max-width y min-height se miden con respecto al contenedor padre. 
+Cuando se utiliza un valor relativo como un porcentaje (%).❌ NO,
+ cuando usas unidades ABSOLUTAS (px, rem, em, etc.)
+
+/* 🤸🏽‍♂️🤸🏽🤸🏽‍♀️PRACTICA: CONTENEDOR RESPONSIVO DE IMG
+ 1. Para todos los elementos, Emplea box-sizing: border-box para que los padding 
+    y bordes se incluyan en las dimensiones totales y evitar cálculos erróneos. 
+ 2. Crea un contenedor principal (section) con un ancho preferentemente width: 500px 
+    pero que pueda reducirse hasta un 70% del ancho de su padre y crecer hasta un 100% del mismo.
+    Añade padding, un color de fondo y un borde. Con margen dentralo horizontalmente.
+ 3. Dentro del contenedor, coloca una imagen que tenga un ancho fijo de 250px, 
+    pero que pueda reducirse hasta un 50% del ancho del contenedor y crecer hasta un 100% del mismo. 
+    Centra la imagen horizontalmente dentro de su padre y añade padding y un border.
+ */

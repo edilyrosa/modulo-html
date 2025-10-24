@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgb(206, 203, 203);
+    }
+
+    .card{
+        width: 300px;
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        border: 2px solid black;
+        align-items: center;
+        justify-content: center;
+        background: white;
+    }
+    .card-titulo{
+        flex:0 1 20%;  
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .card-img{
+        flex:0 0 40%;  
+        background: rgb(190, 224, 239);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid red;
+        overflow: hidden;
+        border-radius: 50%;
+    }
+
+    img{
+        width: 160px; 
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+
+    }
+
+
+
+
+    .card-desc{
+        flex:0 1 40%;  
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    
+
+</style>
+<body>
+    
+<!-- 🤸🏽‍♀️🤸🏽🤸🏽‍♂️💪🏽Práctica de Flex: Card Vertical con Alturas Proporcionadas
+Instrucciones:
+1. Crea una página HTML.
+2. Dentro del <body>, crea un div que sera la card 
+    contenedora flexible de 300px (ancho) x 400px (alto), centrala dentro de body.
+
+3. Dentro de la card añade tres elementos en orden:
+3.1. Un título, 20% de la altura total, NO crece Ni se encoge
+3.2. Una imagen,  ocupa 40% de la altura total,  NO crece Ni se encoge
+3.3. Una descripción, ocupa 40% de la altura total,  NO crece Ni se encoge
+→ Usa Flexbox en la card para apilar los elementos verticalmente centrados uno debajo del otro 
+y asignarles las proporciones de alto indicadas.
+→ Centra la card dentro del contenedor principal.
+→ Aplica borde a la card y a la imagen. -->
+<div class="card">
+    <div class="card-titulo">Titulo de la card</div>
+    <div class="card-img"> 
+        <img src="../assets/image.png" alt="img">
+    </div>
+    <div class="card-desc">Esta es la desc  de la card  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nulla modi quae, iure veniam dolores laboriosam a quo, hic unde nemo maxime labore in dolorem sunt non alias assumenda sed tempora!</div>
+</div>
+</body>
+</html>

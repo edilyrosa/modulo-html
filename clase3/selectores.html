@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            box-sizing: border-box;
+        }
+        section{
+            font-size: 60px;
+        }
+        .saludo{
+            color: red;
+        }
+/* 
+        espacio es todo desc */
+        /* section p{
+        border: 2px solid blue;
+        }
+       
+        /* padre > hijo */
+        section > p{
+        border: 2px solid blue;
+        }
+
+        /* pir id */
+        #miDiv{
+            border: 2px solid green;
+        }
+
+        .alerta{
+            background-color: red;
+        }
+
+         .alerta, .saludo{
+            font-weight: bold;
+         }
+
+         /* div > .saludo{} */
+
+         article * p {}
+
+         .menu > li{}
+
+         /* hrmano inm */
+         h1 + section{}
+
+            /* hermano general */
+         h1 ~ div{
+           background-color: orange;
+           font-size: 120px;
+         }
+
+         h1, h2, h3{
+            color: purple;
+         }
+
+         input[type="text"]{
+            background-color: blanchedalmond;
+         }
+         input[required]{
+            background-color: rgb(244, 14, 133);
+         }
+
+         a[h1ref^="https"]{
+            color: green;
+         }
+    </style>
+</head>
+<body>
+    <h1>selectores validos CSS</h1>
+    <h2>selectores validos CSS</h2>
+    <h2>selectores validos CSS</h2>
+
+    <section class="saludo">
+        hola
+    <p>soy un parrafo</p>
+    <div>
+        <p>soy otro parrafo nieto</p>
+    </div>
+    </section>
+
+    <div id="miDiv" class="alerta">
+        soy div
+    </div>
+
+    <form>
+        <input type="text" >
+        <input type="password" required>
+        <input type="submit" value="enviar">
+    </form>
+
+
+</body>
+</html>

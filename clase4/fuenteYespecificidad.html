@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./fuentes.css" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        /* herencia y selecgtor generico "*" (punto = 0) */
+        body{
+            padding: 12px;
+            color:red;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        /* id (punto = 100) */
+        /* #soy-p{
+            color: rgb(255, 0, 144);
+        } */
+        /* clases, pseduclases, atr [] (punto = 10) */
+        .soy-p{
+            color: yellow;
+        }
+        /* etiquetas (punto = 1) */
+        p{
+            color: yellow;
+        }
+        
+        /* clase, [], pseudoclases (punto = 11) */
+        p, .soy-p {
+            color: rgb(0, 191, 255);  
+        }
+
+        html{
+            font-size: 20px;
+        }
+
+        section{
+            font-family: 'Courier New', Courier, monospace;
+            /* fijo */
+            font-size: 10px; 
+            /* relativo a padre */
+            font-size: 2em; 
+            /* relativo a <html */
+            font-size: 2rem; 
+             font-weight: bold;
+             font-weight: 200;
+             
+             font-style: normal;
+             font-style: italic;
+             font-style: oblique;
+
+             line-height: 1.6;
+
+             text-align: center;
+             text-align: justify;
+
+             text-decoration: underline;
+             text-decoration: underline wavy red;
+             text-decoration: line-through;
+             text-decoration: overline;
+             text-decoration: none;
+
+             text-transform: uppercase;
+             text-transform: lowercase;
+             text-transform: capitalize;
+
+             letter-spacing: 2px;
+             word-spacing: 4px;
+
+
+
+
+
+
+
+
+    
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Fuentes: que fuente tengo? </h1>
+    <p class="soy-p" id="soy-p">hola mundo</p>
+    <section>Lorem ipsum dolor, sit amet consectetur adipisicing 
+        elit. Cum tempora, voluptates consequuntur quidem rerum e
+        xpedita harum? Itaque voluptatem in id nemo, fuga, rerum 
+        a asperiores recusandae commodi, totam inventore quisquam!
+    </section>
+</body>
+</html>

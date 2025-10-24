@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        /* *{
+        DEBEMOS APLICARLA A TODS LOS LEMENTOS
+            box-sizing: border-box 
+        } */
+        .generica{
+            margin: 20px;
+            width: 200px;
+            height: 200px;
+            padding:10px;
+            border: 10px solid rgb(14, 14, 14);
+        }
+        .content-box{
+            /* width: 600px; */
+            box-sizing: content-box;
+            background-color: blue;
+        }
+        .border-box{
+            box-sizing: border-box;
+            background-color: rgb(255, 0, 149);
+        }
+        
+        .overflow{
+            box-sizing: border-box;
+            background-color: rgb(6, 237, 21);
+            overflow: hidden;
+            overflow: scroll;
+            overflow: auto;
+        }
+        .responsiva{
+            height: 200px;
+            box-sizing: border-box;
+            background-color: rgb(255, 136, 0);
+            padding:10px;
+            border: 10px solid rgb(14, 14, 14);
+            margin: 20px auto;
+            width: 90%;
+            max-width: 800px;
+        }
+        .responsiva-dos{
+            box-sizing: border-box;
+            background-color: rgb(0, 195, 255);
+            padding:10px;
+            border: 10px solid rgb(14, 14, 14);
+            margin: 20px auto;
+            width: 300px;
+            max-width: 100%;
+            min-width: 50%;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <h1>Modelo de caja</h1>
+
+    <section class="generica content-box">
+        soy una caja con box-sizing content-box;
+        w + p(d/i)+b(d/i)
+        width: 200px + 10px border + 10px padding = 240px (20 margin)
+    </section>
+    <section class="generica border-box">
+        soy una caja con box-sizing border-box;
+        width: 200px → 200px
+    </section>
+    <section class="generica overflow">
+        it. Quisquam, quod.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+    </section>
+    <section class="responsiva">
+        it. Quisquam, quod.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Le eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        it. Quisquam, quod.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Le eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        it. Quisquam, quod.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Le eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+    </section>
+    <section class="responsiva-dos">
+        it. Quisquam, quod.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, voluptate cupiditate eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+        Le eum esse reprehenderit ab dignissimos veritatis omnis, a nemo itaque autem asperiores molestiae. Nisi voluptatibus dolorem beatae labore perferendis.
+    </section>
+
+
+</body>
+</html>
